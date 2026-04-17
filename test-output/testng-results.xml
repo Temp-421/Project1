@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-09T08:44:19 IST" name="Default suite" finished-at="2026-04-09T08:45:24 IST" duration-ms="65724">
+    <groups>
+    </groups>
+    <test started-at="2026-04-09T08:44:19 IST" name="Default test" finished-at="2026-04-09T08:45:24 IST" duration-ms="65724">
+      <class name="tests.OrangeHRMTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.OrangeHRMTest@7b98f307]" started-at="2026-04-09T08:44:19 IST" name="setup" finished-at="2026-04-09T08:44:37 IST" duration-ms="18030" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginTest()[pri:1, instance:tests.OrangeHRMTest@7b98f307]" started-at="2026-04-09T08:44:37 IST" name="loginTest" finished-at="2026-04-09T08:44:41 IST" duration-ms="4071" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method signature="dashboardTest()[pri:2, instance:tests.OrangeHRMTest@7b98f307]" started-at="2026-04-09T08:44:41 IST" name="dashboardTest" finished-at="2026-04-09T08:44:41 IST" duration-ms="82" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dashboardTest -->
+        <test-method signature="addJobTest()[pri:3, instance:tests.OrangeHRMTest@7b98f307]" started-at="2026-04-09T08:44:41 IST" name="addJobTest" finished-at="2026-04-09T08:44:50 IST" duration-ms="8580" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addJobTest -->
+        <test-method signature="logoutTest()[pri:4, instance:tests.OrangeHRMTest@7b98f307]" started-at="2026-04-09T08:44:50 IST" name="logoutTest" finished-at="2026-04-09T08:45:02 IST" duration-ms="12362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutTest -->
+        <test-method signature="negativeLoginTest()[pri:5, instance:tests.OrangeHRMTest@7b98f307]" started-at="2026-04-09T08:45:02 IST" name="negativeLoginTest" finished-at="2026-04-09T08:45:24 IST" duration-ms="21366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- negativeLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.OrangeHRMTest@7b98f307]" started-at="2026-04-09T08:45:24 IST" name="tearDown" finished-at="2026-04-09T08:45:24 IST" duration-ms="657" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.OrangeHRMTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
